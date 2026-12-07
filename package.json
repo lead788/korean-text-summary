@@ -1,0 +1,53 @@
+{
+  "name": "korean-text-summary",
+  "version": "1.0.0",
+  "description": "긴 글을 요약하고 문장을 다듬는 Node.js 라이브러리 | Summarize long Korean text and polish sentences.",
+  "keywords": [
+    "korean",
+    "korea",
+    "text-summary",
+    "summarization",
+    "text-polish",
+    "텍스트요약",
+    "글요약",
+    "문장다듬기",
+    "문장교정",
+    "AI요약",
+    "한국어요약",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/text_summary?utm_source=npm&utm_medium=lib&utm_campaign=korean-text-summary",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-text-summary.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-text-summary/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
