@@ -1,6 +1,6 @@
 {
   "name": "korean-text-summary",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "긴 글을 요약하고 문장을 다듬는 Node.js 라이브러리 | Summarize long Korean text and polish sentences.",
   "keywords": [
     "korean",
